@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Biodata</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js"></script>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <header class="header">
+      <h1 style="color: rgb(255, 255, 255)">My Portofolio</h1>
+      <nav class="navbar">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section id="home" class="home">
+      <h3>Welcome To Website</h3>
+      <form onsubmit="greetUser();">
+        <input
+          style="padding: 5px; font-size: 16px; color: black"
+          id="nameInput"
+          type="input"
+          placeholder="Masukan Nama Anda"
+          required
+        />
+        <input
+          style="padding: 5px; font-size: 16px; color: black"
+          id="ageInput"
+          type="input"
+          placeholder="Masukan Umur Anda"
+          required
+        />
+        <button class="button" type="submit">Click me</button>
+      </form>
+    </section>
+
+    <section id="about" class="about">
+      <h2>About Me</h2>
+      <div style="display: flex; gap: 20px">
+        <img src=assets/kucing.jpg width="200">
+        <div class="box">
+          <p>
+            Saya Deedat Hibatullah Azira.Saya merupakan pelajar SMK Hang Tuah 1
+            Jakarta.Saat ini saya berada di kelas X RPL .Saya berumur 15 tahun.
+            Saya tinggal di Jakarta Utara tepatnya di daerah tj.priok.Saya
+            mempunyai cita -cita ingin menjadi seorang programmer yang sukses
+            dan terkenal di dunia.
+          </p>
+          <table border="1">
+            <tr>
+              <th>Skills</th>
+            </tr>
+            <tr>
+              <td>HTML basic</td>
+            </tr>
+            <tr>
+              <td>CSS basic</td>
+            </tr>
+            <tr>
+              <td>JS basic</td>
+            </tr>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2 style="margin-bottom: 10px">Contact Me</h2>
+      <p>Whatsapp: 085161600529</p>
+      <p>Instagram:@deedatazira</p>
+    </section>
+  </body>
+</html>

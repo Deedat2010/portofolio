@@ -1,0 +1,90 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Outfit", sans-serif;
+  color: white;
+  outline: none;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #2a5383;
+}
+
+.header {
+  border-bottom: 2px solid white;
+  box-shadow: 0px 0px 30px grey;
+  background-color: #1b3b63;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  width: 100%;
+  position: fixed;
+}
+
+.header h1 {
+  font-family: "outfit", sans-serif;
+  font-size: 30px;
+  text-shadow: 0px 5px 10px black;
+}
+
+.navbar a {
+  text-decoration: none;
+  margin: 5px;
+  font-size: 18px;
+  background-color: rgb(29, 70, 145);
+  padding: 8px 16px;
+  border-radius: 4px;
+}
+
+.button {
+  background-color: rgb(29, 70, 145);
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.home {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: "outfit", sans-serif, bold 800px;
+  font-size: 50px;
+  text-shadow: 0px 5px 10px black;
+}
+.about {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.about h2 {
+  font-family: "outfit", sans-serif;
+  margin: 10px;
+  font-size: 25px;
+  text-shadow: 0px 5px 10px black;
+}
+
+.box {
+  box-shadow: 0px 0px 30px grey;
+  border: 2px solid rgb(255, 255, 255);
+  padding: 12px;
+  width: 400px;
+}
+
+.contact {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
