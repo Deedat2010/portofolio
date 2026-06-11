@@ -30,8 +30,12 @@ body {
   text-shadow: 0px 5px 10px black;
 }
 
+.fade-in {
+  opacity: 0;
+  animation: fadeIn 1.5s ease-in-forward;
+}
 .navbar a {
-  text-decoration: none;
+  text-decoration: none;  
   margin: 5px;
   font-size: 18px;
   background-color: rgb(29, 70, 145);
@@ -55,9 +59,12 @@ body {
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  font-family: "outfit", sans-serif, bold 800px;
+  font-family:
+    "outfit",
+    sans-serif,
+    bold 800px;
   font-size: 50px;
-  text-shadow: 0px 5px 10px black;
+  text-shadow: 0px 5px 10px rgb(0, 0, 0);
 }
 .about {
   height: 100vh;
@@ -87,14 +94,6 @@ body {
   flex-direction: column;
   justify-content: center;
   align-items: center;
-
-  text-align: center;
-  color: white;
-  padding: 40px 0;
-}
-
-.contact-item {
-  margin-top: 10px;
 }
 
 .contact-item a {
@@ -104,15 +103,18 @@ body {
   color: rgb(255, 255, 255);
   text-decoration: none;
   font-size: 16px;
-  transition: transform 0.3s ease, opacity 0.3s ease;
-}
+  transition: transform 0.3s ease, opacity 0.3s ease;}
 
 .contact-item img {
-  width: 24px;
-  height: 24px;
+  width: 30px;
+  height: 30px;
 }
 
-.contact-item a:hover {
-  transform: scale(1.05);
-  opacity: 0.85;
-}
+.contact-item {
+  width: 20px;
+  height: 10px;
+  margin: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease, opacity 0.3s ease;}

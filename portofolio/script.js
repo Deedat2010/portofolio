@@ -4,3 +4,4 @@ function greetUser() {
   alert(`Hello, ${nameInput}! Welcome to the website.`);
   alert(`You are ${ageInput} years old.`);
 }
+
